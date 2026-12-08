@@ -13,13 +13,9 @@
 		<link rel="icon" href="/static/favicon.png" />
 
 		<link rel="stylesheet" href="/css/main.css" />
+		<link rel="stylesheet" href="/css/grids.css" />
 		<script src="/js/loadTemplates.js" type="module"></script>
 		<style>
-			.alumni-container {
-				display: grid;
-				grid-template-columns: repeat(4, 1fr);
-				gap: 1rem;
-			}
 			.alum {
 				padding: 1rem;
 				border: 1px solid var(--color-divider);
@@ -30,25 +26,13 @@
 				box-shadow: var(--sheet-shadow);
 				border: 1px solid var(--color-red);
 			}
-
-			@media screen and (max-width: 960px) {
-				.alumni-container {
-					grid-template-columns: repeat(3, 1fr);
-				}
-			}
-
-			@media screen and (max-width: 790px) {
-				.alumni-container {
-					grid-template-columns: repeat(2, 1fr);
-				}
-			}
 		</style>
 	</head>
 	<body>
 		<template data-include="navbar" data-css="navbar"></template>
 		<main class="container">
 			<h1 style="margin-bottom: 3rem">Alumni</h1>
-			<div class="alumni-container">
+			<div class="grid-4">
 				<a
 					target="_blank"
 					rel="noopener noreferrer"
@@ -199,7 +183,7 @@
 				</a>
 			</div>
 			<br /><br />
-			<div class="alumni-container">
+			<div class="grid-4">
 				<a target="_blank" rel="noopener noreferrer" href="https://www.rupurse.com/">
 					<div class="alum">Ruaridh Purse</div>
 				</a>

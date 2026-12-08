@@ -1,0 +1,33 @@
+@import "./variables.css";
+
+.grid-4,
+.grid-3 {
+	display: grid;
+	gap: 1rem;
+}
+
+.grid-4 {
+	grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-3 {
+	grid-template-columns: repeat(3, 1fr);
+}
+
+@media screen and (max-width: 960px) {
+	.grid-4 {
+		grid-template-columns: repeat(3, 1fr);
+	}
+	.grid-3 {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media screen and (max-width: 790px) {
+	.grid-4 {
+		grid-template-columns: repeat(2, 1fr);
+	}
+	.grid-3 {
+		grid-template-columns: repeat(1, 1fr);
+	}
+}
