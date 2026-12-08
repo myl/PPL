@@ -77,12 +77,12 @@ a:focus {
 }
 
 
-p a {
+p a, h3 a {
 	color: var(--color-red);
 }
 
-p a:hover,
-p a:focus {
+p a:hover, h3 a:hover,
+p a:focus, h3 a:focus {
 	text-decoration: underline;
 }
 
