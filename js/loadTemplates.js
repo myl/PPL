@@ -28,3 +28,11 @@ function appendStylesheet(url) {
 
 const templates = document.querySelectorAll("template[data-include]");
 await Promise.all(Array.from(templates, loadTemplate));
+
+// add navbar listener (dompurify removes it)
+document
+	.querySelector(".navbar-toggler")
+	.addEventListener(
+		"click",
+		() => void document.querySelector(".navbar-item-container").classList.toggle("show"),
+	);
