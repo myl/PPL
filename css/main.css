@@ -76,6 +76,16 @@ a:focus {
 	color: var(--color-red);
 }
 
+
+p a {
+	color: var(--color-red);
+}
+
+p a:hover,
+p a:focus {
+	text-decoration: underline;
+}
+
 button {
 	/* user agent stylesheets love untheming buttons for no reason in particular */
 	font-family: "EB Garamond", serif;

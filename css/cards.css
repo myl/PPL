@@ -1,0 +1,47 @@
+@import "./variables.css";
+
+.card {
+	display: flex;
+	flex-flow: column nowrap;
+	border: 1px solid var(--color-divider);
+	border-radius: var(--border-radius);
+	transition: all 0.25s ease;
+}
+
+.card-body {
+	padding: 1rem;
+}
+
+.card-title {
+	font-size: 1.25rem;
+	font-weight: bold;
+	margin-top: 0;
+}
+
+.card-text {
+	margin: 0;
+}
+
+.card-actions {
+	display: flex;
+	flex-flow: row wrap;
+	align-items: center;
+	justify-content: end;
+}
+
+.card-btn {
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	color: var(--color-red);
+	padding: 0.5rem 1rem;
+	border-radius: var(--border-radius);
+}
+
+.card-btn:hover,
+.card-btn:focus {
+	background: #99000022;
+}
+
+.card-btn:active {
+	background: #99000044;
+}
